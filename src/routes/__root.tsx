@@ -76,10 +76,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "A playful, gamified maths app for Indian students from Class 1 to 8. NCERT-aligned chapters, 100+ worksheets per class, and a parent report showing what to teach next." },
       { name: "author", content: "MathPop" },
       { property: "og:title", content: "MathPop — Fun NCERT Maths for Class 1–8" },
-      { property: "og:description", content: "Gamified NCERT maths practice for Indian students with detailed parent reports." },
+      { property: "og:description", content: "A playful, gamified maths app for Indian students from Class 1 to 8. NCERT-aligned chapters, 100+ worksheets per class, and a parent report showing what to teach next." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "MathPop — Fun NCERT Maths for Class 1–8" },
+      { name: "twitter:description", content: "A playful, gamified maths app for Indian students from Class 1 to 8. NCERT-aligned chapters, 100+ worksheets per class, and a parent report showing what to teach next." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4f3397c6-3f1d-4b37-b627-ecd99c2e0e2d/id-preview-c81035b8--eca3b735-18b1-43f4-959b-3bbdc2e005c9.lovable.app-1778929226984.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/4f3397c6-3f1d-4b37-b627-ecd99c2e0e2d/id-preview-c81035b8--eca3b735-18b1-43f4-959b-3bbdc2e005c9.lovable.app-1778929226984.png" },
     ],
     links: [
       {
