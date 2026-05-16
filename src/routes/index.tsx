@@ -166,7 +166,7 @@ function Index() {
         {/* Active profile HUD */}
         {profile && (
           <>
-            <section className="mb-6 grid gap-3 sm:grid-cols-4">
+            <section className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
               <StreakCard streak={hud.streak} best={hud.best} />
               <GoalCard today={hud.today} />
               <LevelCard level={hud.level} into={hud.into} needed={hud.needed} xp={hud.xp} />

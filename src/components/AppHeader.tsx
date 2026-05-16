@@ -30,17 +30,17 @@ export function AppHeader() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-border/60 bg-background/85 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-        <Link to="/" className="flex items-center gap-2">
-          <div className="grid h-10 w-10 place-items-center rounded-2xl bg-primary text-primary-foreground shadow-pop-sm">
-            <span className="font-display text-xl font-black">π</span>
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-2.5 sm:px-4 sm:py-3">
+        <Link to="/" className="flex items-center gap-2 min-w-0">
+          <div className="grid h-9 w-9 shrink-0 place-items-center rounded-2xl bg-primary text-primary-foreground shadow-pop-sm sm:h-10 sm:w-10">
+            <span className="font-display text-lg font-black sm:text-xl">π</span>
           </div>
-          <div className="leading-tight">
-            <div className="font-display text-lg font-black">MathPop</div>
-            <div className="text-[11px] text-muted-foreground">NCERT • Class 1–8</div>
+          <div className="leading-tight min-w-0">
+            <div className="font-display text-base font-black sm:text-lg">MathPop</div>
+            <div className="hidden text-[11px] text-muted-foreground sm:block">NCERT • Class 1–8</div>
           </div>
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           {name && (
             <Link
               to="/"
@@ -54,19 +54,21 @@ export function AppHeader() {
           <span className="hidden rounded-full bg-foreground/5 px-3 py-1 text-xs font-bold md:inline">
             🎯 {Math.min(today, DAILY_GOAL)}/{DAILY_GOAL}
           </span>
-          <span className="rounded-full bg-secondary/40 px-3 py-1 text-xs font-bold">Lv {level}</span>
-          <span className="rounded-full bg-accent/40 px-3 py-1 text-xs font-bold">⭐ {stars}</span>
-          <span className="rounded-full bg-primary/15 px-3 py-1 text-xs font-bold">🔥 {streak}d</span>
+          <span className="rounded-full bg-secondary/40 px-2 py-1 text-[11px] font-bold sm:px-3 sm:text-xs">Lv {level}</span>
+          <span className="rounded-full bg-accent/40 px-2 py-1 text-[11px] font-bold sm:px-3 sm:text-xs">⭐ {stars}</span>
+          <span className="rounded-full bg-primary/15 px-2 py-1 text-[11px] font-bold sm:px-3 sm:text-xs">🔥 {streak}d</span>
           <button
             onClick={() => setMuted(SFX.toggle())}
             title={muted ? "Unmute sounds" : "Mute sounds"}
-            className="grid h-8 w-8 place-items-center rounded-full bg-foreground/5 text-sm hover:bg-foreground/10"
+            className="hidden h-8 w-8 place-items-center rounded-full bg-foreground/5 text-sm hover:bg-foreground/10 sm:grid"
           >{muted ? "🔇" : "🔊"}</button>
           <Link
             to="/parents"
-            className="rounded-full bg-foreground px-3 py-1.5 text-xs font-bold text-background hover:opacity-90"
+            title="Parents"
+            className="rounded-full bg-foreground px-2.5 py-1.5 text-xs font-bold text-background hover:opacity-90 sm:px-3"
           >
-            Parents
+            <span className="sm:hidden">👨‍👩‍👧</span>
+            <span className="hidden sm:inline">Parents</span>
           </Link>
         </div>
       </div>

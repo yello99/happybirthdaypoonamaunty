@@ -215,12 +215,12 @@ function PlayPage() {
 
         <div
           key={idx}
-          className="rounded-3xl border-2 border-foreground/10 bg-card p-6 shadow-pop animate-in fade-in slide-in-from-right-4 duration-200"
+          className="rounded-3xl border-2 border-foreground/10 bg-card p-4 shadow-pop animate-in fade-in slide-in-from-right-4 duration-200 sm:p-6"
         >
             <div className="text-xs font-semibold uppercase text-muted-foreground">
               {TOPIC_LABEL[item.topic]}
             </div>
-            <div className="mt-2 font-display text-2xl font-extrabold leading-tight sm:text-3xl">
+            <div className="mt-2 font-display text-xl font-extrabold leading-tight sm:text-3xl">
               {item.question.prompt}
             </div>
 
@@ -256,13 +256,17 @@ function PlayPage() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   disabled={!!feedback}
+                  inputMode={/^-?\d/.test(item.question.answer) ? "decimal" : "text"}
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="off"
                   placeholder="Type your answer"
                   className="flex-1 rounded-2xl border-2 border-foreground/10 bg-background px-4 py-3 font-display text-xl font-bold outline-none focus:border-primary"
                 />
                 {!feedback && (
                   <button
                     type="submit"
-                    className="rounded-2xl bg-primary px-5 py-3 font-display font-extrabold text-primary-foreground shadow-pop-sm"
+                    className="rounded-2xl bg-primary px-5 py-4 font-display text-lg font-extrabold text-primary-foreground shadow-pop-sm active:translate-y-0.5"
                   >
                     Check
                   </button>
