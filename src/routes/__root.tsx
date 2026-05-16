@@ -71,14 +71,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" },
-      { name: "theme-color", content: "#FF6B9D" },
-      { name: "background-color", content: "#FF6B9D" },
-      { name: "mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
-      { name: "apple-mobile-web-app-title", content: "MathPop" },
-      { name: "format-detection", content: "telephone=no" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "MathPop — Fun NCERT Maths for Class 1–8" },
       { name: "description", content: "A playful, gamified maths app for Indian students from Class 1 to 8. NCERT-aligned chapters, 100+ worksheets per class, and a parent report showing what to teach next." },
       { name: "author", content: "MathPop" },
@@ -89,9 +82,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
-      { rel: "stylesheet", href: appCss },
-      { rel: "icon", type: "image/png", href: "/icon-192.png" },
-      { rel: "apple-touch-icon", href: "/icon-192.png" },
+      {
+        rel: "stylesheet",
+        href: appCss,
+      },
     ],
   }),
   shellComponent: RootShell,
