@@ -256,7 +256,7 @@ function PlayPage() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   disabled={!!feedback}
-                  inputMode={/^-?\d/.test(item.question.answer) ? "decimal" : "text"}
+                  inputMode="text"
                   autoComplete="off"
                   autoCorrect="off"
                   autoCapitalize="off"
